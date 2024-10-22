@@ -1,8 +1,6 @@
-![Logo del Proyecto](https://via.placeholder.com/150)
-
 # Proyecto: TransferBol
 
-![Logo del Proyecto](attachment:/mnt/data/A_logo_for_a_project_called_'TransferBol'._The_log.png)
+![image](https://github.com/user-attachments/assets/a0d197ca-2158-4e21-ab15-c2785e88d3e4)
 
 ## Objetivo
 
