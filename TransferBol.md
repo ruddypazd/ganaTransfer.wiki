@@ -7,6 +7,11 @@
 
 Aprovechar el límite diario de retiro de dólares en bancos de Bolivia para enviar dinero a Brasil, cambiarlo a reales y luego venderlo en Bolivia al tipo de cambio "blue", generando una ganancia aprovechando la diferencia cambiaria.
 
+## Límites de Transferencias bancarias
+
+![image](https://github.com/user-attachments/assets/d94b7ee0-360e-495a-9048-c110fcb43cf4)
+
+
 ## Modelo de Operación
 
 1. **Transferencia Bancaria**: Los usuarios registran su cuenta en la app para realizar el retiro diario máximo permitido en dólares desde su banco en Bolivia.
@@ -15,7 +20,7 @@ Aprovechar el límite diario de retiro de dólares en bancos de Bolivia para env
 
 ## Cálculo de Costos y Ganancias
 
-- **Monto Diario a Transferir**: **\$1,000 USD**
+- **Monto mensual a Transferir**: **\$1,000 USD**
 - **Cambio en Brasil**: **\$1,000 USD** = **6,960 BOB**
 - **Venta en Bolivia** (tipo "blue"): **\$1,000 USD** = **10,500 BOB**
 - **Ganancia Bruta**: **10,500 BOB - 6,960 BOB = 3,540 BOB**
