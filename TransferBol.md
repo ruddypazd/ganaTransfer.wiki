@@ -1,6 +1,7 @@
 # Proyecto: TransferBol
 
-![image](https://github.com/user-attachments/assets/a0d197ca-2158-4e21-ab15-c2785e88d3e4)
+![image](https://github.com/user-attachments/assets/8a1a33ce-93a0-433b-8708-4642c267134b)
+
 
 ## Objetivo
 
